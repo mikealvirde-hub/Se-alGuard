@@ -1,0 +1,6 @@
+-keep class rikka.shizuku.** { *; }
+-dontwarn rikka.shizuku.**
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keepattributes Signature
+-keepattributes *Annotation*

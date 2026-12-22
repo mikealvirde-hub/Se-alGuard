@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Orejas sutiles de oso (firma Mike) integradas al escudo -->
+    <path
+        android:pathData="M36,34 m-7.2,0 a7.2,7.2 0 1,0 14.4,0 a7.2,7.2 0 1,0 -14.4,0"
+        android:fillColor="#1A2130"
+        android:strokeColor="#34D399"
+        android:strokeWidth="2.0" />
+    <path
+        android:pathData="M72,34 m-7.2,0 a7.2,7.2 0 1,0 14.4,0 a7.2,7.2 0 1,0 -14.4,0"
+        android:fillColor="#1A2130"
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="2.0" />
+    <path
+        android:pathData="M36,34 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0"
+        android:fillColor="#3334D399" />
+    <path
+        android:pathData="M72,34 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0"
+        android:fillColor="#33A78BFA" />
+
+    <!-- Escudo principal redondeado -->
+    <path
+        android:pathData="M54,27 C63,27 72,30 76,34 L76,55 C76,68 65.5,76.5 54,82 C42.5,76.5 32,68 32,55 L32,34 C36,30 45,27 54,27 Z"
+        android:strokeWidth="2.8">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="32"
+                android:startY="27"
+                android:endX="76"
+                android:endY="82">
+                <item android:offset="0.0" android:color="#1E2738" />
+                <item android:offset="1.0" android:color="#121722" />
+            </gradient>
+        </aapt:attr>
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="32"
+                android:startY="27"
+                android:endX="76"
+                android:endY="82">
+                <item android:offset="0.0" android:color="#34D399" />
+                <item android:offset="0.55" android:color="#6EE7B7" />
+                <item android:offset="1.0" android:color="#A78BFA" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ondas Wi-Fi (morado suave) -->
+    <path
+        android:pathData="M41.5,45.5 C48.4,39.3 59.6,39.3 66.5,45.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M46.2,50.8 C50.5,47.0 57.5,47.0 61.8,50.8"
+        android:fillColor="#00000000"
+        android:strokeColor="#C4B5FD"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round" />
+
+    <!-- Barras de senal movil 4G/LTE (verde menta) -->
+    <path
+        android:pathData="M43,66.5 L43,61.5"
+        android:fillColor="#00000000"
+        android:strokeColor="#34D399"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M50.3,66.5 L50.3,58.2"
+        android:fillColor="#00000000"
+        android:strokeColor="#34D399"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M57.7,66.5 L57.7,54.8"
+        android:fillColor="#00000000"
+        android:strokeColor="#6EE7B7"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M65,66.5 L65,51.6"
+        android:fillColor="#00000000"
+        android:strokeColor="#34D399"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round" />
+
+    <!-- Punto central luminoso -->
+    <path
+        android:pathData="M54,72.2 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0"
+        android:fillColor="#ECFEFF" />
+</vector>
