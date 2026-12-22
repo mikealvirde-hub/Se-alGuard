@@ -4,6 +4,7 @@ import android.net.Network
 import android.os.SystemClock
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import okhttp3.Dns
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.net.ConnectException
@@ -46,7 +47,11 @@ class NetDiagnostics {
         return try {
             baseClient.newBuilder()
                 .socketFactory(boundNetwork.socketFactory)
-                .dns { host -> boundNetwork.getAllByName(host).toList() }
+                .dns(object : Dns {
+                    override fun lookup(hostname: String): List<InetAddress> {
+                        return boundNetwork.getAllByName(hostname).toList()
+                    }
+                })
                 .build()
         } catch (_: Throwable) {
             baseClient
